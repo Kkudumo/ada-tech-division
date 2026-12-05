@@ -22,7 +22,7 @@ META = {
 "problems/windows-update-not-working": ("Windows Update Stuck or Failing? How to Fix It | ADA Tech",
      "Windows Update stuck, failing with an error code or undoing changes? The usual causes, eight checks including repair commands, and repair from [[price:winupdate]]."),
 "problems/wifi-keeps-disconnecting": ("Wi-Fi Not Working or Keeps Disconnecting? Fixes | ADA Tech",
-     "Wi-Fi not working on a laptop or PC, or keeps dropping? Tell a router fault from a laptop fault, check after a power outage. Setup from [[price:router]] in Rundu."),
+     "Wi-Fi keeps disconnecting? Check whether it affects one laptop or every device, then try the right router, signal or Windows fixes."),
 "problems/laptop-battery-draining-fast": ("Laptop Battery Draining Fast? How to Check | ADA Tech",
      "Laptop battery drains fast, dies suddenly or says plugged in, not charging? How to run the built-in Windows battery report and read its real condition."),
 "problems/printer-not-printing": ("Printer Offline or Not Printing? How to Fix It | ADA Tech",
